@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>MH Label Studio — TVS LP 44 BU</title>
+<style>
+:root{--bg:#eef1f5;--panel:#fff;--ink:#172033;--muted:#64748b;--line:#dce2ea;--accent:#2563eb;--accent2:#1d4ed8;--dark:#111827}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Arial,Helvetica,sans-serif}
+header{background:var(--dark);color:#fff;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:38px;height:38px;border:1px solid #64748b;border-radius:10px;display:grid;place-items:center;font-weight:800;letter-spacing:-1px}.brand h1{font-size:17px;margin:0}.brand p{margin:2px 0 0;color:#cbd5e1;font-size:12px}
+.top-meta{font-size:12px;color:#cbd5e1}
+.app{max-width:1400px;margin:20px auto;padding:0 16px;display:grid;grid-template-columns:minmax(310px,440px) minmax(320px,1fr);gap:18px;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 4px 18px #0f172a0a;overflow:hidden}
+.panel-head{padding:15px 17px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.panel-head h2{font-size:15px;margin:0}.panel-body{padding:16px}
+.section-title{font-size:11px;text-transform:uppercase;letter-spacing:.09em;font-weight:800;color:#64748b;margin:2px 0 11px}
+.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px}.field.full{grid-column:1/-1}
+label{font-size:12px;font-weight:700;color:#475569}
+input,textarea,select{width:100%;border:1px solid #cbd5e1;border-radius:8px;padding:9px 10px;font:14px Arial;color:#172033;background:#fff;outline:none}
+input:focus,textarea:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px #2563eb18}
+textarea{resize:vertical;min-height:65px}
+hr{border:0;border-top:1px solid var(--line);margin:14px 0}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{border:0;border-radius:9px;padding:11px 14px;font-weight:700;font-size:13px;cursor:pointer}
+.btn.primary{background:var(--accent);color:white}.btn.primary:hover{background:var(--accent2)}
+.btn.secondary{background:#e8edf5;color:#1e293b}.btn.ghost{background:#fff;border:1px solid var(--line);color:#334155}
+.btn:active{transform:translateY(1px)}
+.note{font-size:11px;color:var(--muted);line-height:1.5}
+.preview-panel{position:sticky;top:14px}
+.preview-toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.preview-stage{background:#e8edf3;padding:22px;display:flex;justify-content:center;align-items:flex-start;overflow:auto;min-height:560px}
+.label{width:100mm;height:150mm;background:#fff;color:#000;padding:5mm;display:flex;flex-direction:column;gap:3mm;overflow:hidden;box-shadow:0 5px 22px #0f172a25;font-family:Arial,Helvetica,sans-serif;flex:none}
+.label .section{border:0.35mm solid #000;border-radius:2mm;padding:3mm}
+.label .heading{font-size:13pt;font-weight:700;margin-bottom:3mm;letter-spacing:.02em}
+.label .name{font-size:16pt;font-weight:800;line-height:1.2;overflow-wrap:anywhere}
+.label .address{font-size:10pt;font-weight:600;line-height:1.45;white-space:pre-line;overflow-wrap:anywhere}
+.label .phone{font-size:11pt;font-weight:700;line-height:1.4;margin-top:2mm;white-space:pre-line}
+.label .divider{border-top:.4mm solid #000;margin:2mm 0}
+.label .ship-title{font-size:12pt;font-weight:800;margin-bottom:2mm}
+.label .badges{display:grid;grid-template-columns:repeat(2,1fr);gap:2mm}
+.label .badge-item{border:.3mm solid #000;border-radius:2mm;text-align:center;padding:3mm 1mm;font-size:9pt;font-weight:700;line-height:1.35;min-height:15mm;display:flex;align-items:center;justify-content:center;white-space:pre-line}
+.label .footer{margin-top:auto;border-top:.35mm solid #000;padding-top:2mm;font-size:8pt;font-weight:700;text-align:center;overflow-wrap:anywhere}
+.status{font-size:12px;color:#64748b}
+@media(max-width:850px){.app{grid-template-columns:1fr}.preview-panel{position:static}.preview-stage{min-height:0;padding:14px}.label{transform-origin:top center}}
+@media(max-width:420px){.field-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.preview-stage{justify-content:flex-start}}
+@media print{
+  @page{size:100mm 150mm;margin:0}
+  html,body{width:100mm;height:150mm;margin:0!important;padding:0!important;background:#fff!important}
+  header,.editor-panel,.preview-panel .panel-head,.preview-toolbar,.status{display:none!important}
+  .app{display:block;margin:0!important;padding:0!important;max-width:none!important}
+  .preview-panel{position:static;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
+  .preview-stage{display:block;padding:0!important;margin:0!important;min-height:0!important;background:#fff!important;overflow:visible!important}
+  .label{width:100mm!important;height:150mm!important;margin:0!important;box-shadow:none!important;transform:none!important;break-after:avoid;page-break-after:avoid}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="logo">MH</div><div><h1>MH Label Studio</h1><p>Shipping label designer · TVS LP 44 BU · 203 DPI</p></div></div>
+  <div class="top-meta">100 × 150 mm · Thermal Transfer</div>
+</header>
+<main class="app">
+  <section class="panel editor-panel">
+    <div class="panel-head"><h2>Label details</h2><button class="btn ghost" id="resetBtn" type="button">Reset sample</button></div>
+    <div class="panel-body">
+      <div class="section-title">Sender</div>
+      <div class="field"><label for="fromName">Sender / Business name</label><input id="fromName" value="MUHAMMEDHASEEB MHTECH"></div>
+      <div class="field"><label for="fromAddress">Sender address</label><textarea id="fromAddress">MH TECH CARE
+KOTTOOR
+CALICUT
+Kerala 673016</textarea></div>
+      <div class="field"><label for="fromPhone">Sender phone number(s)</label><input id="fromPhone" value="+91 8089844353 / +91 7034612718"></div>
+      <hr>
+      <div class="section-title">Recipient</div>
+      <div class="field"><label for="toName">Recipient name</label><input id="toName" value="Anand Joseph"></div>
+      <div class="field"><label for="toAddress">Recipient address</label><textarea id="toAddress">Brightcore Expert Hospital
+Bellkar Road, Hebbal, Bangalore
+Karnataka</textarea></div>
+      <div class="field"><label for="toPhone">Recipient phone</label><input id="toPhone" value="+91 8508170474"></div>
+      <hr>
+      <div class="section-title">Shipping instructions</div>
+      <div class="field"><label for="instructions">Instruction tiles (one per line; use | between symbol and text)</label><textarea id="instructions">↑ ↑ | THIS SIDE UP
+◇ | HANDLE WITH CARE
+♧ | KEEP DRY
+! | FRAGILE</textarea></div>
+      <div class="field"><label for="footerText">Footer text</label><input id="footerText" value="MH TECH CARE • THANK YOU"></div>
+      <hr>
+      <div class="section-title">Print options</div>
+      <div class="controls">
+        <div class="field"><label for="fontScale">Text size</label><select id="fontScale"><option value="0.9">Small</option><option value="1" selected>Normal</option><option value="1.1">Large</option><option value="1.2">Extra large</option></select></div>
+        <div class="field"><label for="borderWidth">Border weight</label><select id="borderWidth"><option value="0.25">Thin</option><option value="0.35" selected>Normal</option><option value="0.5">Bold</option></select></div>
+      </div>
+      <div class="controls">
+        <button class="btn primary" id="printBtn" type="button">Print label</button>
+        <button class="btn secondary" id="saveBtn" type="button">Save details</button>
+        <button class="btn ghost" id="loadBtn" type="button">Load saved</button>
+        <button class="btn ghost" id="clearBtn" type="button">Clear form</button>
+      </div>
+      <p class="note">Print dialog: choose TVS LP 44 BU, paper size 100 × 150 mm, scale 100%, margins None, and turn off browser headers/footers. Select Thermal Transfer in the printer driver.</p>
+      <p class="status" id="status" aria-live="polite">Live preview updates as you type.</p>
+    </div>
+  </section>
+
+  <section class="panel preview-panel">
+    <div class="panel-head"><h2>Live label preview</h2><div class="preview-toolbar"><span class="note">Actual size: 100 × 150 mm</span></div></div>
+    <div class="preview-stage">
+      <article class="label" id="label">
+        <div class="section">
+          <div class="heading">FROM</div>
+          <div class="name" id="pFromName"></div>
+          <div class="address" id="pFromAddress"></div>
+          <div class="divider"></div>
+          <div class="phone" id="pFromPhone"></div>
+        </div>
+        <div class="section">
+          <div class="heading">TO</div>
+          <div class="name" id="pToName"></div>
+          <div class="address" id="pToAddress"></div>
+          <div class="phone" id="pToPhone"></div>
+        </div>
+        <div class="section">
+          <div class="ship-title">SHIPPING INSTRUCTIONS</div>
+          <div class="badges" id="pInstructions"></div>
+        </div>
+        <div class="footer" id="pFooter"></div>
+      </article>
+    </div>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const fields = ['fromName','fromAddress','fromPhone','toName','toAddress','toPhone','instructions','footerText','fontScale','borderWidth'];
+function render(){
+  $('pFromName').textContent=$('fromName').value;
+  $('pFromAddress').textContent=$('fromAddress').value;
+  $('pFromPhone').textContent=$('fromPhone').value;
+  $('pToName').textContent=$('toName').value;
+  $('pToAddress').textContent=$('toAddress').value;
+  $('pToPhone').textContent=$('toPhone').value;
+  $('pFooter').textContent=$('footerText').value;
+  const items=$('instructions').value.split('\n').map(x=>x.trim()).filter(Boolean);
+  $('pInstructions').replaceChildren();
+  items.slice(0,6).forEach(item=>{
+    const parts=item.split('|');
+    const tile=document.createElement('div');
+    tile.className='badge-item';
+    tile.textContent=parts.length>1 ? parts[0].trim()+'\n'+parts.slice(1).join('|').trim() : item;
+    $('pInstructions').appendChild(tile);
+  });
+  const scale=parseFloat($('fontScale').value)||1;
+  $('label').style.setProperty('--font-scale',scale);
+  $('label').querySelectorAll('.heading').forEach(el=>el.style.fontSize=(13*scale)+'pt');
+  $('label').querySelectorAll('.name').forEach(el=>el.style.fontSize=(16*scale)+'pt');
+  $('label').querySelectorAll('.address').forEach(el=>el.style.fontSize=(10*scale)+'pt');
+  $('label').querySelectorAll('.phone').forEach(el=>el.style.fontSize=(11*scale)+'pt');
+  $('label').querySelectorAll('.badge-item').forEach(el=>el.style.fontSize=(9*scale)+'pt');
+  $('label').style.setProperty('--border-width',$('borderWidth').value+'mm');
+  $('label').querySelectorAll('.section').forEach(el=>el.style.borderWidth=$('borderWidth').value+'mm');
+  $('status').textContent='Preview updated. Check all text fits before printing.';
+}
+fields.forEach(id=>$(id).addEventListener('input',render));
+$('printBtn').addEventListener('click',()=>window.print());
+$('saveBtn').addEventListener('click',()=>{
+  const data={};fields.forEach(id=>data[id]=$(id).value);
+  try{localStorage.setItem('mhLabelStudio',JSON.stringify(data));$('status').textContent='Details saved in this browser.';}
+  catch(e){$('status').textContent='Could not save in this browser.';}
+});
+$('loadBtn').addEventListener('click',()=>{
+  try{const data=JSON.parse(localStorage.getItem('mhLabelStudio')||'null');if(!data){$('status').textContent='No saved details found.';return;}
+  fields.forEach(id=>{if(data[id]!==undefined)$(id).value=data[id];});render();$('status').textContent='Saved details loaded.';}
+  catch(e){$('status').textContent='Could not load saved details.';}
+});
+$('clearBtn').addEventListener('click',()=>{
+  ['fromName','fromAddress','fromPhone','toName','toAddress','toPhone','instructions','footerText'].forEach(id=>$(id).value='');render();$('status').textContent='Form cleared.';
+});
+$('resetBtn').addEventListener('click',()=>{
+  $('fromName').value='MUHAMMEDHASEEB MHTECH';
+  $('fromAddress').value='MH TECH CARE\nKOTTOOR\nCALICUT\nKerala 673016';
+  $('fromPhone').value='+91 8089844353 / +91 7034612718';
+  $('toName').value='Anand Joseph';
+  $('toAddress').value='Brightcore Expert Hospital\nBellkar Road, Hebbal, Bangalore\nKarnataka';
+  $('toPhone').value='+91 8508170474';
+  $('instructions').value='↑ ↑ | THIS SIDE UP\n◇ | HANDLE WITH CARE\n♧ | KEEP DRY\n! | FRAGILE';
+  $('footerText').value='MH TECH CARE • THANK YOU';
+  $('fontScale').value='1';$('borderWidth').value='0.35';render();$('status').textContent='Sample details restored.';
+});
+render();
+</script>
+</body>
+</html>
